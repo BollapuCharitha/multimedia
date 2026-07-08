@@ -1,0 +1,148 @@
+<!doctype html>
+<html>
+  <head>
+    <title>My HTML Projects</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f4f4f4;
+        padding: 40px;
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 15px;
+      }
+
+      .intro {
+        text-align: center;
+        max-width: 900px;
+        margin: auto;
+        margin-bottom: 40px;
+        font-size: 18px;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+      }
+
+      .card {
+        background: white;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        transition: 0.3s;
+      }
+
+      .project-no {
+        color: #0066ff;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .card h2 {
+        margin-bottom: 15px;
+      }
+
+      .card p {
+        color: #555;
+        line-height: 1.6;
+      }
+
+      .tags {
+        margin-top: 15px;
+        font-weight: bold;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background: #0066ff;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+
+      .btn:hover {
+        background: #0047b3;
+      }
+
+      @media (max-width: 900px) {
+        .projects {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 600px) {
+        .projects {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>My HTML Projects</h1>
+
+    <p class="intro">
+      Explore my HTML projects developed during my Full Stack Java learning
+      journey.
+    </p>
+
+    <div class="projects">
+      <div class="card">
+        <div class="project-no">PROJECT 01</div>
+        <h2>Favourite Songs & Movies</h2>
+        <p>
+          Multimedia webpage using audio, video, images and embedded content.
+        </p>
+        <p class="tags">Tags: audio, video, iframe</p>
+        <a href="./favourie.html" class="btn">Open Project</a>
+      </div>
+
+      <div class="card">
+        <div class="project-no">PROJECT 02</div>
+        <h2>Life & Skills Portfolio</h2>
+        <p>
+          Personal portfolio showcasing achievements, skills, hobbies and
+          projects.
+        </p>
+        <p class="tags">Tags: ol, ul, dl</p>
+        <a href="./skills.html" class="btn">Open Project</a>
+      </div>
+
+      <div class="card">
+        <div class="project-no">PROJECT 03</div>
+        <h2>Course Time Table</h2>
+        <p>Student timetable created using HTML tables.</p>
+        <p class="tags">Tags: table, rowspan, colspan</p>
+        <a href="./timetable.html" class="btn">Open Project</a>
+      </div>
+
+      <div class="card">
+        <div class="project-no">PROJECT 04</div>
+        <h2>Developer Portfolio</h2>
+        <p>Professional portfolio displaying profile, education and skills.</p>
+        <p class="tags">Tags: nav, section, footer</p>
+        <a href="./portfolio.html" class="btn">Open Project</a>
+      </div>
+
+      
+      </div>
+    </div>
+  </body>
+</html>
